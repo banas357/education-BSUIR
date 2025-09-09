@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0447\u0435\u0431\u0430\\\u043E\u0430\u0438\u043F\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\lab 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD9AF5CA-BBA0-4523-94C6-30BC6D2E8391}|lab 2.vcxproj|D:\\\u0423\u0447\u0435\u0431\u0430\\\u043E\u0430\u0438\u043F\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\lab 2\\lab 2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FD9AF5CA-BBA0-4523-94C6-30BC6D2E8391}|lab 2.vcxproj|solutionrelative:lab 2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab 2.cpp",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\\u043E\u0430\u0438\u043F\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\lab 2\\lab 2.cpp",
+              "RelativeDocumentMoniker": "lab 2.cpp",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\\u043E\u0430\u0438\u043F\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\lab 2\\lab 2.cpp",
+              "RelativeToolTip": "lab 2.cpp",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAADUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-18T14:50:03.749Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

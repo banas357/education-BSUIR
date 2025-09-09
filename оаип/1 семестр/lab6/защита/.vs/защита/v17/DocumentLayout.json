@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0447\u0435\u0431\u0430\\\u043E\u0430\u0438\u043F\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\lab6\\\u0437\u0430\u0449\u0438\u0442\u0430\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5232AEE6-C8C3-4596-8672-DA6756E67605}|\u0437\u0430\u0449\u0438\u0442\u0430.vcxproj|D:\\\u0423\u0447\u0435\u0431\u0430\\\u043E\u0430\u0438\u043F\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\lab6\\\u0437\u0430\u0449\u0438\u0442\u0430\\\u0437\u0430\u0449\u0438\u0442\u0430.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5232AEE6-C8C3-4596-8672-DA6756E67605}|\u0437\u0430\u0449\u0438\u0442\u0430.vcxproj|solutionrelative:\u0437\u0430\u0449\u0438\u0442\u0430.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u0437\u0430\u0449\u0438\u0442\u0430.cpp",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\\u043E\u0430\u0438\u043F\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\lab6\\\u0437\u0430\u0449\u0438\u0442\u0430\\\u0437\u0430\u0449\u0438\u0442\u0430.cpp",
+              "RelativeDocumentMoniker": "\u0437\u0430\u0449\u0438\u0442\u0430.cpp",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\\u043E\u0430\u0438\u043F\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\lab6\\\u0437\u0430\u0449\u0438\u0442\u0430\\\u0437\u0430\u0449\u0438\u0442\u0430.cpp",
+              "RelativeToolTip": "\u0437\u0430\u0449\u0438\u0442\u0430.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-30T10:07:56.666Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

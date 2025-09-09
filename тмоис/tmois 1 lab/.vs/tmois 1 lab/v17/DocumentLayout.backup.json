@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0447\u0435\u0431\u0430\\\u0442\u043C\u043E\u0438\u0441\\tmois 1 lab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B26F3946-BC71-42A2-9AD8-76DA5D2A1E6F}|tmois 1 lab.vcxproj|D:\\\u0423\u0447\u0435\u0431\u0430\\\u0442\u043C\u043E\u0438\u0441\\tmois 1 lab\\tmois 1 lab.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B26F3946-BC71-42A2-9AD8-76DA5D2A1E6F}|tmois 1 lab.vcxproj|solutionrelative:tmois 1 lab.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u0442\u043C\u043E\u0438\u0441\\fhntv\\fhntv.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "fhntv.cpp",
+              "DocumentMoniker": "D:\\\u0442\u043C\u043E\u0438\u0441\\fhntv\\fhntv.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\\u0442\u043C\u043E\u0438\u0441\\fhntv\\fhntv.cpp",
+              "ToolTip": "D:\\\u0442\u043C\u043E\u0438\u0441\\fhntv\\fhntv.cpp",
+              "RelativeToolTip": "..\\..\\..\\\u0442\u043C\u043E\u0438\u0441\\fhntv\\fhntv.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-29T18:09:34.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "tmois 1 lab.cpp",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\\u0442\u043C\u043E\u0438\u0441\\tmois 1 lab\\tmois 1 lab.cpp",
+              "RelativeDocumentMoniker": "tmois 1 lab.cpp",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\\u0442\u043C\u043E\u0438\u0441\\tmois 1 lab\\tmois 1 lab.cpp",
+              "RelativeToolTip": "tmois 1 lab.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-17T09:43:53.88Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

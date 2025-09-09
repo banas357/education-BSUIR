@@ -1,0 +1,12 @@
+﻿  tmois 2.cpp
+D:\Учеба\тмоис\tmois 2\tmois 2.cpp(39,36): warning C4244: =: преобразование "double" в "_Ty", возможна потеря данных
+D:\Учеба\тмоис\tmois 2\tmois 2.cpp(39,36): warning C4244:         with
+D:\Учеба\тмоис\tmois 2\tmois 2.cpp(39,36): warning C4244:         [
+D:\Учеба\тмоис\tmois 2\tmois 2.cpp(39,36): warning C4244:             _Ty=int
+D:\Учеба\тмоис\tmois 2\tmois 2.cpp(39,36): warning C4244:         ]
+D:\Учеба\тмоис\tmois 2\tmois 2.cpp(164,20): warning C4244: =: преобразование "double" в "_Ty", возможна потеря данных
+D:\Учеба\тмоис\tmois 2\tmois 2.cpp(164,20): warning C4244:         with
+D:\Учеба\тмоис\tmois 2\tmois 2.cpp(164,20): warning C4244:         [
+D:\Учеба\тмоис\tmois 2\tmois 2.cpp(164,20): warning C4244:             _Ty=int
+D:\Учеба\тмоис\tmois 2\tmois 2.cpp(164,20): warning C4244:         ]
+  tmois 2.vcxproj -> D:\Учеба\тмоис\tmois 2\x64\Debug\tmois 2.exe

@@ -1,0 +1,48 @@
+Orders was sorted by FIO
+9
+Vereschako Ivan Andreevich
+ juice
+ juice
+ juice
+ borscht
+8
+1989-01-01 10:49
+cash
+
+7
+Ratkevich Andrey Vitaljevich
+ cheesecake
+ mashed potatoes with chicken cutlet
+ juice
+14
+2006-07-31 23:00
+online
+
+3
+Loyko Stanislav Pavlovich
+ compote
+ juice
+ juice
+4
+2021-06-23 20:30
+card
+
+1
+Shumilov Artem Aleksandrovich
+ Caesar salad
+ macaroni and cheese
+ juice
+7
+2020-03-01 13:01
+card
+
+1
+Loyko Stanislav Pavlovich
+ Caesar salad
+ cabbage soup
+ macaroni and cheese
+9
+2020-03-01 12:23
+card
+
+
